@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Read(//c/M Dimas Ulinuha/kumpulan dokumen dimas/Kumpulan tugas/Pak Uli Rizki/almuni/**)",
+      "Bash(php artisan *)",
+      "Read(//c/M Dimas Ulinuha/kumpulan dokumen dimas/Kumpulan tugas/Pak Uli Rizki/almuni/backend/**)",
+      "Bash(cat \"c:/M Dimas Ulinuha/kumpulan dokumen dimas/Kumpulan tugas/Pak Uli Rizki/almuni/backend/.env\" | grep SESSION)",
+      "Bash(php -r ' *)",
+      "Bash(cat \"c:/M Dimas Ulinuha/kumpulan dokumen dimas/Kumpulan tugas/Pak Uli Rizki/almuni/backend/database/migrations/2024_01_01_000002_create_users_table.php\")",
+      "Read(//c/M Dimas Ulinuha/kumpulan dokumen dimas/Kumpulan tugas/Pak Uli Rizki/almuni/backend/database/migrations/**)",
+      "Bash(ls \"c:/M Dimas Ulinuha/kumpulan dokumen dimas/Kumpulan tugas/Pak Uli Rizki/almuni/backend/app/Http/Middleware/\")",
+      "Read(//c/M Dimas Ulinuha/kumpulan dokumen dimas/Kumpulan tugas/Pak Uli Rizki/almuni/backend/app/Http/Middleware/**)",
+      "Bash(cat \"c:/M Dimas Ulinuha/kumpulan dokumen dimas/Kumpulan tugas/Pak Uli Rizki/almuni/backend/app/Http/Middleware/CheckRole.php\")",
+      "Bash(cat \"c:/M Dimas Ulinuha/kumpulan dokumen dimas/Kumpulan tugas/Pak Uli Rizki/almuni/backend/bootstrap/app.php\")",
+      "Read(//c/M Dimas Ulinuha/kumpulan dokumen dimas/Kumpulan tugas/Pak Uli Rizki/almuni/backend/bootstrap/**)",
+      "Bash(curl -s -X POST http://localhost:8000/api/login -H \"Content-Type: application/json\" -H \"Accept: application/json\" -d \"{\\\\\"identifier\\\\\":\\\\\"admin@ppka-unuha.ac.id\\\\\",\\\\\"password\\\\\":\\\\\"Admin@1234\\\\\"}\")",
+      "Bash(cat \"c:/M Dimas Ulinuha/kumpulan dokumen dimas/Kumpulan tugas/Pak Uli Rizki/almuni/backend/database/seeders/ProdiSeeder.php\")",
+      "Read(//c/M Dimas Ulinuha/kumpulan dokumen dimas/Kumpulan tugas/Pak Uli Rizki/almuni/backend/database/seeders/**)",
+      "Read(//c/M Dimas Ulinuha/kumpulan dokumen dimas/Kumpulan tugas/Pak Uli Rizki/almuni/backend/app/Http/Controllers/Api/**)",
+      "Read(//c/M Dimas Ulinuha/kumpulan dokumen dimas/Kumpulan tugas/Pak Uli Rizki/almuni/backend/routes/**)",
+      "Read(//c/M Dimas Ulinuha/kumpulan dokumen dimas/Kumpulan tugas/Pak Uli Rizki/almuni/backend/app/Models/**)",
+      "PowerShell(Get-Command composer -ErrorAction SilentlyContinue; Get-Command php -ErrorAction SilentlyContinue; Test-Path \"C:\\\\ProgramData\\\\ComposerSetup\\\\bin\\\\composer.bat\"; Test-Path \"$env:APPDATA\\\\Composer\\\\vendor\\\\bin\\\\composer\")",
+      "Read(//c/laragon/bin/**)"
+    ],
+    "additionalDirectories": [
+      "c:\\M Dimas Ulinuha\\kumpulan dokumen dimas\\Kumpulan tugas\\Pak Uli Rizki\\almuni\\backend\\app\\Http\\Controllers\\Api",
+      "c:\\M Dimas Ulinuha\\kumpulan dokumen dimas\\Kumpulan tugas\\Pak Uli Rizki\\almuni\\backend\\routes",
+      "c:\\M Dimas Ulinuha\\kumpulan dokumen dimas\\Kumpulan tugas\\Pak Uli Rizki\\almuni\\backend\\database\\migrations",
+      "c:\\M Dimas Ulinuha\\kumpulan dokumen dimas\\Kumpulan tugas\\Pak Uli Rizki\\almuni\\backend\\app\\Models",
+      "c:\\M Dimas Ulinuha\\kumpulan dokumen dimas\\Kumpulan tugas\\Pak Uli Rizki\\almuni\\backend\\database\\seeders"
+    ]
+  }
+}
